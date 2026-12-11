@@ -16,6 +16,8 @@ A URL seleciona a versão de leitura restrita na branch `develop`.
 2. Disponibilize o valor em `LOOMING_API_TOKEN` pelo gerenciador de segredos do cliente ou pelo ambiente do processo. O token deve ficar fora da conversa, do histórico do terminal, dos argumentos de comandos e dos arquivos de configuração versionados.
 3. Defina `LOOMING_MCP_URL` com a URL HTTPS terminada em `/mcp` indicada pelo portal desse mesmo ambiente. Inicie o cliente com acesso às duas variáveis.
 
+No piloto de produção, confirme com o administrador a inscrição do operador para aquele beneficiário. Cada operador recebe um token dedicado. Informe o identificador público do registro do token ao administrador e guarde o segredo no cliente. A conexão também precisa sair por uma rede autorizada. Se o agente roda na nuvem, use a saída do serviço que executa as chamadas. Se roda no seu computador, a saída pode ser a VPN da empresa.
+
 No Codex CLI, registre o servidor com o nome da variável que contém o token.
 
 ```sh

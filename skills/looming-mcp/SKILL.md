@@ -13,6 +13,12 @@ description: Conecte clientes MCP ao Looming por HTTP nativo com token de benefi
 
 O servidor usa autenticação Bearer e aplica `restricted_read` a todas as chamadas aceitas. O escopo pertence ao beneficiário do token. A APIKey geral da conta ou do integrador é recusada. Use um cliente com suporte nativo a Streamable HTTP e cabeçalhos de autenticação.
 
+## Inscrição no piloto
+
+Para usar o piloto de produção, confirme com o administrador a inscrição do operador, do beneficiário e do identificador público do token dedicado. O mesmo IP de saída pode atender vários operadores. Cada um usa sua própria credencial.
+
+O cliente faz a conexão a partir da rede onde ele executa. Um agente local pode sair pela VPN corporativa. Um agente hospedado usa a saída do provedor. Um 403 na borda pode indicar que o piloto está fechado ou que a rede ainda precisa ser autorizada. O código de aplicação `MCP_PILOT_NOT_AUTHORIZED` indica que o acesso autenticado precisa de revisão no cadastro do piloto. Informe ao administrador o ambiente, o horário e a origem esperada. Preserve o token no gerenciador de segredos.
+
 ## Registrar o servidor no cliente
 
 ### Codex CLI
